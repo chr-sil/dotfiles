@@ -11,6 +11,10 @@ vim.api.nvim_create_autocmd("BufEnter", {
   pattern = "*",
   callback = function()
     vim.opt.number = true
-    vim.opt.relativenumber = true
+    -- vim.opt.relativenumber = true
   end,
 })
+
+vim.o.autoread = true
+vim.api.nvim_create_autocmd({ "FocusGained", "BufEnter", "CursorHold", "CursorHoldI" }, { command = "checktime" })
+

@@ -106,6 +106,9 @@ source $ZSH/oh-my-zsh.sh
 #
 # Example aliases
 alias py=python3
+
+# Rust / Cargo
+export PATH="$HOME/.cargo/bin:$PATH"
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 # To customize prompt, run `p10k configure` or edit ~/.p10k.zsh.
@@ -113,3 +116,6 @@ alias py=python3
 
 # Exoscale config setup, defaulted to /Library/Application Support/exoscale
 export ECOSCALE_CONFIG=~/.config/exoscale/exoscale.toml
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+eval "$(/opt/homebrew/bin/brew shellenv)"
